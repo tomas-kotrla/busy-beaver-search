@@ -1,0 +1,19 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+*.out
+a.out
+bb
+build/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Czech course report (kept locally, not published)
+kotrlto1.md
+.gitkeep
